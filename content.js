@@ -48,6 +48,7 @@ window.CHAPTERS = Array.from({ length: 24 }, function (_, i) {
       { h: 'The Problem', photo: 'img/agentic-os-problem.jpg', p: [
         "Higher education is changing faster than most of the companies that serve it. Students expect a digital, personal experience, campuses are under pressure on cost and outcomes, and AI agents are starting to sit between people and the brands they deal with. The client, a national campus retailer, was outspent, rarely the cheapest and not the fastest, so doing the same things a little better would not be enough.",
         "I was asked to give its executive team a view of the state of innovation in higher education and the agentic opportunities open to companies in the space: what is real today, what is coming, and where to move first. The presentation below is that view."] },
+      { curtain: { src: 'higher-ed/index.html', title: 'Strategy Day' } },
     ]; }
   if (i === 6) { c.title = 'Data Foundations'; c.kicker = 'BBW, McDonalds'; }
   if (i === 7) { c.title = '1:Many'; c.kicker = 'Workshops and presentations'; c.img = 'img/one-many.jpg'; c.hero = true;

@@ -1,0 +1,39 @@
+/* Inspiration chapter */
+.sheet .inner.inspomode .wrap{max-width:1180px}
+.ins{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,calc(4*var(--vw,1vw)),64px);align-items:start;margin:clamp(24px,calc(5*var(--vh,1vh)),56px) 0 clamp(56px,calc(10*var(--vh,1vh)),110px)}
+.ins-f{margin:0}
+.ins-f img{display:block;width:100%;height:auto;border-radius:4px;background:#000}
+.ins-f figcaption{margin-top:.8em;font-size:.78rem;line-height:1.5;color:var(--tl-sub)}
+.ins-t h3{margin:0 0 .8em;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--tl-sub);font-weight:700}
+.sheet .ins-t p{margin:0 0 1em;font-size:clamp(1.1rem,calc(1.5*var(--vw,1vw)),1.35rem);line-height:1.6;color:var(--tl-ink);max-width:36em}
+.bk{position:relative;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:clamp(24px,calc(4*var(--vw,1vw)),72px);align-items:start}
+.bk-side{position:sticky;top:61px;margin-top:-35px}
+.bk-big{display:flex;align-items:flex-end;gap:.5em;margin:0 0 .6em}
+.bk-big b{font-size:clamp(4rem,calc(8*var(--vw,1vw)),7rem);line-height:.8;font-weight:700;letter-spacing:-.04em;color:var(--tl-ink)}
+.bk-big span{font-size:.72rem;line-height:1.35;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--tl-sub);padding-bottom:.2em}
+.bk-note{margin:0 0 1.4em;max-width:19em;font-size:.82rem;line-height:1.5;color:var(--tl-sub)}
+.bk-h{margin:0 0 1em;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--tl-sub);font-weight:700}
+.bk-cv{position:relative;display:block;color:inherit;text-decoration:none;width:min(100%,clamp(200px,calc(24*var(--vw,1vw)),340px));aspect-ratio:2/3;background:rgba(127,127,127,.12);border-radius:3px;overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.bk-pv{display:block;width:100%;height:100%;object-fit:cover;transition:opacity .14s}
+.bk-pv.out{opacity:0}
+.bk-l{list-style:none;margin:0;padding:0;border-top:1px solid var(--tl-ink)}
+.bk-r{display:grid;grid-template-columns:clamp(96px,calc(9*var(--vw,1vw)),130px) 1fr;gap:1em;align-items:center;padding:clamp(5px,calc(.8*var(--vh,1vh)),8px) 0;border-bottom:1px solid var(--tl-ink);outline:0;cursor:default;opacity:0;transform:translateY(8px);animation:bkIn .5s var(--d,0ms) both;transition:opacity .25s}
+@keyframes bkIn{to{opacity:1;transform:none}}
+.bk-l:hover .bk-r,.bk-l:focus-within .bk-r{opacity:.3;animation:none;transform:none}
+.bk-l .bk-r:hover,.bk-l .bk-r:focus{opacity:1}
+.bk-n{font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--tl-sub);display:flex;align-items:center;gap:.6em;white-space:nowrap}
+.bk-r.now .bk-n{color:var(--tl-blue)}
+.bk-n i{width:.6em;height:.6em;border-radius:50%;background:currentColor;animation:bkPulse 1.6s infinite}
+@keyframes bkPulse{50%{opacity:.25}}
+.bk-m{display:flex;align-items:baseline;justify-content:space-between;gap:1em;min-width:0}
+.sheet .bk-t{margin:0;font-size:clamp(1.1rem,calc(1.9*var(--vw,1vw)),1.6rem);line-height:1.15;letter-spacing:-.01em;font-weight:600;text-transform:uppercase;color:var(--tl-ink)}
+.bk-t sup{margin-left:.55em;font-size:.45em;font-weight:500;letter-spacing:0;vertical-align:top;position:relative;top:.1em;color:var(--tl-sub)}
+.sheet .bk-a{margin:0;font-size:clamp(.78rem,calc(1*var(--vw,1vw)),.92rem);color:var(--tl-sub);white-space:nowrap;text-align:right}
+.bk-r.ph .bk-t,.bk-r.ph .bk-a,.bk-r.ph .bk-t sup{color:var(--tl-sub);opacity:.55}
+@media(max-width:860px){.bk{grid-template-columns:1fr}.bk-side{position:static}.bk-cv{display:none}.bk-m{flex-wrap:wrap}.bk-a{text-align:left}}
+@media(prefers-reduced-motion:reduce){.bk-r{animation:none;opacity:1;transform:none}.bk-n i{animation:none}}
+@media(max-width:760px){.ins{grid-template-columns:1fr}}
+
+.bk-gr{position:absolute;left:0;right:0;bottom:0;padding:.7em 1em;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;opacity:0;transition:opacity .2s}
+.bk-cv:hover .bk-gr,.bk-cv:focus-visible .bk-gr{opacity:1}
+.bk-cv.nolink{pointer-events:none}.bk-cv.nolink .bk-gr{display:none}

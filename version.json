@@ -1,0 +1,118 @@
+{
+ "commit": 30,
+ "changes": 3,
+ "log": [
+  {
+   "v": "v3.7",
+   "note": "Arrange calendar menu, Tools menu, Slideshow and back icon, About card, Share copy link, Welcome chapter, portrait lightening"
+  },
+  {
+   "v": "v4.3",
+   "note": "Chapter labels at bottom right; Welcome headshot shoulder extension with subtle wave; hover labels on message and FaceTime icons"
+  },
+  {
+   "v": "v5.1",
+   "note": "Welcome chapter vision text written"
+  },
+  {
+   "v": "v6.6",
+   "note": "About photo timeline; wider first photo; Universal Design chapter; full-screen hero chapter; chapter titles 4 to 14; Inspiration chapter"
+  },
+  {
+   "v": "v7.2",
+   "note": "Universal Design summary strip (client, timeline, role, scope) and subhead"
+  },
+  {
+   "v": "v8.2",
+   "note": "Universal Design content blocks (Problem, Strategy, What I learned); interactive world map mock-up"
+  },
+  {
+   "v": "v9.1",
+   "note": "Rollout planner: country groups, two phasing paths, running tally"
+  },
+  {
+   "v": "v10.5",
+   "note": "Hover info on map; release order list with individual releases; path story under map; revenue by year; Global by design path with redesign risk"
+  },
+  {
+   "v": "v11.1",
+   "note": "Rollout map simplified: three approach tabs, year-coloured map and year columns"
+  },
+  {
+   "v": "v12.4",
+   "note": "Map height corrected; 39 client countries, all clickable; map note removed; anchor country per year"
+  },
+  {
+   "v": "v13.4",
+   "note": "Rollout map replaced by a mountains timeline: 16 grouped releases, priority score axis (value to the company divided by complexity), launch teams slider with a 3 year target stretching to 5 years, mountains morph between approaches"
+  },
+  {
+   "v": "v14.6",
+   "note": "Universal Design header shrinks into a light translucent bar, with Problem text and farmer photo; About timeline scrolls on to the next chapter; Process/AI chapter with a white-labelled customer experience map; Consumer Context Engine chapter with an interactive lifecycle loop; Agentic OS chapter format with the Strategy Day microsite (kept out of git until anonymized)"
+  },
+  {
+   "v": "v15.5",
+   "note": "Agentic OS chapter renamed Innovation in Higher Education with a new still hero photo and an anonymous industry advisor brief; the strategy content slides up over the pinned Problem as a frameless curtain (microsite stays git-ignored); hero images stay pinned on every chapter while content scrolls over; header title shrinks in step with the scroll; gap above the Problem closed"
+  },
+  {
+   "v": "v16.1",
+   "note": "Pinned Problem section on Innovation in Higher Education: heading and photo box 20px lower, Problem text 10px higher"
+  },
+  {
+   "v": "v17.1",
+   "note": "Grid thumbnail titles move out of the cards into the black space below the images and appear on hover, in Slides and Film"
+  },
+  {
+   "v": "v18.1",
+   "note": "Lifecycle loop on Consumer Context Engine redrawn as an infinity loop with a crossing, thicker band, four middle milestones, photos filling both lobes and mile markers; pinned scroll lights the moments and reveals each stage's attributes"
+  },
+  {
+   "v": "v19.2",
+   "note": "From data to action on Consumer Context Engine: three pinned, scroll-driven scenes (media flywheel, customer onboarding, SMS engagement); dotted connectors on the lifecycle loop grow with the scroll"
+  },
+  {
+   "v": "v20.2",
+   "note": "Inspiration chapter: Metzker self-portrait lead section with space for writing; 2026 reading list with covers that follow the hovered or clicked title and link to each book on Goodreads"
+  },
+  {
+   "v": "v21.3",
+   "note": "Site scales to fit smaller laptop screens (about 82 percent at 1440 wide); tall images on flip cards scroll inside the embedded page; placeholder Strategy and What I learned sections removed from Innovation in Higher Education"
+  },
+  {
+   "v": "v22.4",
+   "note": "From data to action rebuilt as four connected hand-drawn journeys (Media Flywheel, Customer Onboarding, Social Proof, Agentic Commerce) with click-through steps and a CDP variables bar; process map fills the page without Expand; softer title shadow; runner photos replaced"
+  },
+  {
+   "v": "v23.6",
+   "note": "Media Flywheel refined with sponsored search results, three-product landing page, product page with sizes, email capture and hand-drawn shoes; six-question shoe finder; Social Proof with week 2 plan, Strava connect and event page; infinity section rises over The Problem with no fade; Trust = Data + Time subhead; tabs on the page with one black panel and first tab plays once"
+  },
+  {
+   "v": "v24.6",
+   "note": "Scroll cue and locked highlights on the infinity loop; mobile layout for From data to action; Media Flywheel renamed Acquisition; Strategy and What I learned collapse to the foot of the chapter; project details held on screen while The Problem pauses; new project facts"
+  },
+  {
+   "v": "v25.2",
+   "note": "Loop runner photos fill the whole teardrop with no white edges; Everyday Mover back to the original sunset track photo"
+  },
+  {
+   "v": "v26.1",
+   "note": "1:Many chapter opens with a photo of me presenting"
+  },
+  {
+   "v": "v27.4",
+   "note": "1:Many chapter rebuilt as a full page: facts, cleaned-up story, what we covered, client logo band and a sideways-scrolling highlights reel"
+  },
+  {
+   "v": "v28.5",
+   "note": "Agentic Marketing case study chapter with scroll-driven task funnel (draggable timeline) and Launch Shapes presets section; chart axis captions and footnote edits"
+  },
+  {
+   "v": "v29.4",
+   "note": "Agentic Marketing: dark funnel blend with tasks that turn green when complete, Five Workflows section with value stream map, closing sections on what it will take and open decisions"
+  },
+  {
+   "v": "v30.3",
+   "note": "Funnel: original shape with tasks spread top to bottom, hover card with owner and complexity, counters in their own strip; quiz email mock-up with ratings on the left and spec explanations on the right"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
- "commit": 30,
- "changes": 3,
+ "commit": 31,
+ "changes": 4,
  "log": [
   {
    "v": "v3.7",
@@ -113,6 +113,10 @@
   {
    "v": "v30.3",
    "note": "Funnel: original shape with tasks spread top to bottom, hover card with owner and complexity, counters in their own strip; quiz email mock-up with ratings on the left and spec explanations on the right"
+  },
+  {
+   "v": "v31.4",
+   "note": "Welcome photo aligned with the text; four books added with Crook Manifesto reading now; Strategy Day pages rebuilt as a neutral higher-ed folder in the Higher Ed chapter; demo scales to fit its frame"
   }
  ]
 }
